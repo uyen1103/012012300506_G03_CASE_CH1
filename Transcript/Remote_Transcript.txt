@@ -1,0 +1,44 @@
+**********************
+Windows PowerShell transcript start
+Start time: 20261217112330
+Username: G03-ADM01\OpsG03
+RunAs User: G03-ADM01\OpsG03
+Configuration Name: 
+Machine: G03-ADM01 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 4916
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\CaseEvidence\CH1\Remote_Transcript.txt
+PS C:\Users\OpsG03> Invoke-Command -ComputerName G03-SRV01 -Credential $cred -ScriptBlock {
+  hostname
+  whoami
+  Get-NetIPAddress -AddressFamily IPv4 -InterfaceAlias Ethernet0 | Select-Object IPAddress
+  Get-Volume -DriveLetter D
+  Get-Service WinRM
+  "Remote-Proof $(Get-Date)" | Out-File D:\CASE-CH1\Remote-Proof.txt
+  Get-Content D:\CASE-CH1\Remote-Proof.txt
+}
+G03-SRV01
+g03-srv01\opsg03
+
+IPAddress   PSComputerName RunspaceId
+---------   -------------- ----------
+172.20.3.10 G03-SRV01      524fee99-400f-491e-9122-a20cc5100163
+            G03-SRV01      524fee99-400f-491e-9122-a20cc5100163
+            G03-SRV01      524fee99-400f-491e-9122-a20cc5100163
+Remote-Proof 12/17/2026 11:23:36
+
+
+PS C:\Users\OpsG03> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261217112345
+**********************
