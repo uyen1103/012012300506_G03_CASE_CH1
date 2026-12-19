@@ -1,0 +1,6 @@
+E19 - So sanh Baseline_1 (15/12/2026 16:12) va Baseline_2 (17/12/2026 12:02), G03-SRV01
+Noi dung chung (18 muc): ten may G03-SRV01, Server 2022 Standard Evaluation build 20348, workgroup QTMG03, mui gio SE Asia, IPv4 172.20.3.10/24, profile Private, firewall 3 profile bat, rule ICMPv4 LocalSubnet, volume D DATA-G03 NTFS, OpsG03 thuoc Administrators, cap nhat KB5137287/KB5143584/KB5134643, WinRM Running + listener HTTP 5985 -> GIONG NHAU.
+Khac biet 1: LocalAccountTokenFilterPolicy = 1 (Baseline_2) - thay doi co chu dich, nhat ky C34.
+Khac biet 2: Remote-Proof.txt co noi dung "Remote-Proof 12/17/2026 11:23:36" (Baseline_2) - bang chung PowerShell Remoting, nhat ky C36.
+Khac biet 3: thoi diem xuat khac nhau; dinh dang lenh xuat khac nhau.
+Phep thu hoi quy sau khac phuc INC-G03-01: xem E18_06 va BienBanSuCo_G03.docx.
