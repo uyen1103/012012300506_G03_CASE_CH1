@@ -1,8 +1,0 @@
-E16 - Gia tri goc TrustedHosts tren G03-ADM01 (nhom 3, lop 012012300506)
-
-Gia tri goc truoc khi cai Windows Admin Center: KHONG CHUP DUOC (nhom chua ghi lai gia tri truoc khi cai WAC).
-15/12/2026, sau khi cai WAC: TrustedHosts = "*" do trinh cai dat tu dat (anh E16_01, luc 18:34).
-15/12/2026, 18:35: dat ve rong; kiem tra lai luc 18:38 (anh E16_04, E16_05; nhat ky C25).
-16/12/2026: dat TrustedHosts = G03-SRV01 (anh E16_02; nhat ky C33).
-17/12/2026: hoan tac ve rong sau nghiem thu (anh E20_01; nhat ky C46).
-Khong dung TrustedHosts = * de vuot loi.
